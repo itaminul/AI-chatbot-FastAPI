@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic-settings==2.16.2
